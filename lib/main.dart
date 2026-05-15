@@ -349,7 +349,6 @@ class _TopBarState extends State<TopBar> {
   void _stopAutoRefresh() {
     _locationTimer?.cancel();
     _locationTimer = null;
-    //test
   }
 
   @override
