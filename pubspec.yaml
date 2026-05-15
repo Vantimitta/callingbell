@@ -1,0 +1,62 @@
+name: finalmockup
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_skill: ^0.9.36
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  http: ^1.6.0
+  flutter_svg: ^2.3.0
+  cached_network_image: ^3.4.1
+  carousel_slider: ^5.1.2
+  flutter_cache_manager: ^3.4.1
+  flutter_native_splash: ^2.4.7
+  google_fonts: ^8.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+# =========================
+# SPLASH SCREEN
+# =========================
+
+flutter_native_splash:
+  image: assets/images/CallBell.png
+  android: true
+  ios: true
+  fullscreen: true
+
+  android_12:
+    color: "#000000"
+    image: assets/images/CallBell.png
+
+# =========================
+# APP ICON
+# =========================
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/CallBell.png"
+  min_sdk_android: 21
